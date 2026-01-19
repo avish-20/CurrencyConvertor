@@ -2,11 +2,10 @@ spring:
   application:
     name: CurrencyConvertor
 
-  server:
-    port=8080
+server:
+  port: 8080
 
-  currency:
-    api:
-      base-url=https://api.freecurrencyapi.com/v1
-      key= "fca_live_VXnQLv4JGBeNmKIer0a5TEYvwg5jCVd9YMBJBaKS"
-
+currency:
+  api:
+    base-url: https://api.freecurrencyapi.com/v1
+    key: fca_live_VXnQLv4JGBeNmKIer0a5TEYvwg5jCVd9YMBJBaKS
